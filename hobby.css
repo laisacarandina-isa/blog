@@ -1,0 +1,116 @@
+ody {
+    font-family: Arial, Helvetica, sans-serif;
+    background-color:#e0cafa;
+    color: #390475;
+}
+
+.cabecalho {
+    background-color: #390475;
+    color: white;
+    text-align: center;
+    padding: 25px;
+    border-bottom: 4px solid #e0cafa
+}
+
+h1 {
+    margin-bottom: 12px;
+    color: #a584f2;
+}
+
+p {
+    margin-bottom: 18px;
+}
+
+.coisas {
+    display: flex;
+    justify-content: center;
+    gap: 15px;
+}
+
+.card-coisas {
+    text-decoration: none;
+    color: rgb(121, 18, 141);
+    background-color: #e0cafa;
+    padding: 10px 20px;
+    border: 2px solid #a584f2;
+    border-radius: 6px;
+    display: inline-block;
+}
+
+.card-coisas:hover {
+    background-color:#a584f2;
+    color:#390475;
+}
+
+.card-coisas:active {
+    background-color:#d0c1f5;
+    color: #390475;
+}
+.faixa {
+    padding: 15px;
+    margin-top: 5px;
+}
+
+.divisao {
+    background-color: rgb(228, 186, 247);
+    padding: 25px;
+    margin: 10px auto;
+    border: 2px solid #b489e6;
+    border-radius: 10px;
+    width: 92%;
+}
+
+.divisao h2 {
+    color: #390475;
+    margin-bottom: 15px;
+    font-size: 22px;
+}
+
+.divisao p {
+    font-size: 14px;
+    margin-bottom: 10px;
+}
+
+.divisao ul {
+    padding-left: 20px;
+    line-height: 1.7;
+    font-size: 14px;
+}
+
+.cards-atracoes {
+    display: flex;
+    justify-content: space-evenly;
+    margin-top: 20px;
+}
+
+.card-atracao {
+    background-color: #a584f2;
+    border: 2px solid #663e78;
+    border-radius: 9px;
+    padding: 20px;
+    width: 190px;
+    text-align: center;
+}
+
+h3 {
+    color: #390475;
+    margin-bottom: 15px;
+    font-size: 16px;
+}
+
+.card-atracao p {
+    font-size: 13px;
+}
+
+img {
+    
+    height: 150px;
+    width: 200px;
+}
+.girar{
+    animation: girar 2s infinite;
+}
+@keyframes girar{
+    from{transform: rotate(0deg);}
+    to{transform: rotate(360deg);}
+}

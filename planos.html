@@ -1,0 +1,394 @@
+
+<!DOCTYPE html>
+<html lang="pt-br">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <meta name="description" content="Meus planos">
+    <title>Meus Planos</title>
+
+    <style>
+        body {
+            background-color: #fff0f5;
+            background-image: url("padrao-sem-emenda-botanico-flor-desabrochando_1182-1253.avif");
+            background-size: 400px;
+            font-family: Georgia, serif;
+            color: #58243e;
+            line-height: 1.6;
+            margin: 0;
+        }
+
+        header {
+            background: linear-gradient(135deg, #e88baa, #b84b78);
+            color: white;
+            text-align: center;
+            padding: 40px;
+        }
+
+        header h1 {
+            font-size: 40px;
+        }
+
+        header p {
+            font-style: italic;
+        }
+
+        nav {
+            background-color: #8f3159;
+            text-align: center;
+            padding: 15px;
+        }
+
+        nav a {
+            color: white;
+            text-decoration: none;
+            margin: 15px;
+            font-weight: bold;
+            transition: 0.5s;
+        }
+
+        nav a:hover {
+            color: #ffc8dc;
+        }
+
+        main {
+            width: 90%;
+            max-width: 1000px;
+            margin: auto;
+        }
+
+        section {
+            background-color: rgba(255, 255, 255, 0.93);
+            padding: 30px;
+            margin-top: 30px;
+            border-radius: 18px;
+            border: 2px solid #edb4ca;
+           
+        }
+
+        h2 {
+            color: #a33e6c;
+            text-align: center;
+            margin-bottom: 20px;
+        }
+
+        h2:hover {
+            color: #e66c9e;
+        }
+
+        h3 {
+            color: #a33e6c;
+            text-align: center;
+        }
+
+        .introducao {
+           text-align: center;
+           font-size: 18px;
+           width: 90%;
+           height: 180px;
+           margin: auto;
+           padding: 15px;
+           background-color: #ffe1ec;
+           border: 2px solid #edb4ca;
+           border-radius: 15px;
+           overflow: auto;
+           box-shadow: 0 3px 10px rgb(90, 9, 77);
+        }
+    
+
+        .planos {
+            display: grid;
+            gap: 20px;
+        }
+
+        .card {
+            background-color: #ffe1ec;
+            padding: 20px;
+            border-radius: 15px;
+            border: 1px solid #e8a2bd;
+            transition: 0.4s;
+            box-shadow: 0 3px 10px rgb(90, 9, 79);
+        }
+
+        .card:hover {
+            background-color: #ffc9dd;
+            transform: scale(1.03);
+        }
+
+        .card p {
+            text-align: justify;
+        }
+        
+        .lista {
+            height: 120px;
+            overflow: scroll;
+            background-color: #fff0f5;
+            border: 2px solid #edb4ca;
+            border-radius: 12px;
+            padding: 15px 15px 15px 35px;
+        }
+
+        .lista li {
+            padding: 8px;
+            margin-bottom: 8px;
+            border-radius: 8px;
+            transition: 0.4s;
+        }
+
+        .lista li:hover {
+            background-color: #f5c0d4;
+            color: #a33e6c;
+        }
+
+        .frase {
+            background-color: #f5c0d4;
+            padding: 25px;
+            text-align: center;
+            font-size: 21px;
+            font-style: italic;
+            border-radius: 15px;
+            transition: 0.4s;
+        }
+
+        .frase:hover {
+            background-color: #e88baa;
+            color: white;
+        }
+
+        .cor {
+            background-color: #a63c6b;
+            color: white;
+            padding: 13px 25px;
+            border: none;
+            border-radius: 25px;
+            font-size: 16px;
+            cursor: pointer;
+            transition: 0.4s;
+            margin: 8px;
+        }
+
+        .cor:hover {
+            background-color: #e66c9e;
+            transform: scale(1.08);
+        }
+
+        .botoes {
+            text-align: center;
+        }
+
+        footer {
+            background-color: #8f3159;
+            color: white;
+            text-align: center;
+            padding: 30px;
+            margin-top: 40px;
+        }
+
+        footer a {
+            color: #ffd4e4;
+            text-decoration: none;
+            transition: 0.4s;
+        }
+
+        footer a:hover {
+            color: #ff9fc4;
+        }
+
+        @keyframes aparecer {
+            0% {
+                opacity: 0;
+                transform: translateY(-20px);
+            }
+
+            100% {
+                opacity: 1;
+                transform: translateY(0);
+            }
+        }
+
+        @media (max-width: 600px) {
+            header h1 {
+                font-size: 32px;
+            }
+
+            nav a {
+                display: inline-block;
+                margin: 5px;
+            }
+
+            section {
+                padding: 20px;
+            }
+        }
+    </style>
+</head>
+
+<body>
+
+    <header>
+        <h1><u> Meus Planos</u> </h1>
+    </header>
+
+    <nav>
+        <a href="#inicio">Início</a>
+        <a href="#sonhos">Meus sonhos</a>
+        <a href="#objetivos">Objetivos</a>
+        <a href="#futuro">Futuro</a>
+    </nav>
+
+    <main>
+
+        <section id="inicio">
+            <h2>Um pouquinho sobre meus sonhos 🌷</h2>
+
+            <p class="introducao">
+                Todos nós temos sonhos que acreditamos fielmente que vamos realizar!!
+                Sonhar é importante para mantermos nossos desejos vivos e essência presente
+                independente do momento da vida que estamos.
+                <br><br>
+                Meus planos incluem viajar pelo mundo, conhecer diferentes
+                culturas, me formar, trabalhar com algo que realmente goste,
+                me aproximar cada vez mais de Deus, construir uma família
+                e, principalmente, nunca deixar de ser feliz.
+                <br><br>
+                Quero viver momentos inesquecíveis, conhecer pessoas
+                especiais e aproveitar cada fase da minha vida.
+                A vida é feita de pequenos momentos que se tornam
+                grandes lembranças que carregaremos por toda a vida.🤍
+            </p>
+        </section>
+
+        <section id="sonhos">
+            <h2>Meus maiores sonhos 🌸</h2>
+
+            <div class="planos">
+
+                <div class="card">
+                    <h3>Viagens 🤍</h3>
+                    <p>
+                        Conhecer o mundo, visitar lugares diferentes,
+                        experimentar comidas típicas, conhecer novas
+                        culturas e registrar tudo.
+                        Quero conhecer lugares que sempre admirei
+                        e viver experiências.
+                    </p>
+                </div>
+
+                <div class="card">
+                    <h3>Estudos e trabalho 🤍</h3>
+                    <p>
+                        Me formar, conquistar minha independência
+                        e trabalhar com algo que eu AME.
+                        Quero olhar para minha trajetória e sentir
+                        orgulho de todo o esforço que fiz para chegar
+                        onde sempre desejei.
+                    </p>
+                </div>
+
+                <div class="card">
+                    <h3>Fé 🤍</h3>
+                    <p>
+                        Me aproximar cada vez mais da Igreja,
+                        fortalecer minha fé e nunca esquecer
+                        de agradecer a Deus pelas oportunidades,
+                        pelas conquistas e até pelos desafios.
+                    </p>
+                </div>
+
+                <div class="card">
+                    <h3>Família 🤍</h3>
+                    <p>
+                        Construir uma família baseada no amor,
+                        respeito, carinho e companheirismo.
+                        Encontrar alguém que me faça bem e
+                        compartilhar a vida com pessoas que
+                        realmente desejam minha felicidade.
+                    </p>
+                </div>
+
+                <div class="card">
+                    <h3>Dança 🤍</h3>
+                    <p>
+                        Nunca deixar de dançar, independentemente
+                        da minha idade ou das responsabilidades.
+                        A dança é uma forma de expressão,
+                        liberdade e felicidade que quero levar
+                        comigo por toda a vida.
+                    </p>
+                </div>
+
+                <div class="card">
+                    <h3>Felicidade 🤍</h3>
+                    <p>
+                        Estar rodeada de pessoas que me querem bem,
+                        aproveitar as pequenas coisas, sorrir muito,
+                        conhecer novas versões de mim mesma e
+                        encontrar felicidade até nos dias simples.
+                    </p>
+                </div>
+
+            </div>
+        </section>
+
+        <section id="objetivos">
+            <h2>Meus objetivos para o futuro</h2>
+
+            <p>
+                Sei que para realizar sonhos deve haver dedicação, paciência
+                e coragem. Por isso, existem algumas coisas que
+                quero conquistar ao longo da minha vida. ☀️💐
+            </p>
+
+            <br>
+
+            <ul class="lista">
+                <li>Concluir meus estudos e continuar aprendendo.</li>
+                <li>Conquistar minha independência financeira.</li>
+                <li>Conhecer pelo menos alguns dos países que sonho visitar.</li>
+                <li>Manter por perto as pessoas que amo.</li>
+                <li>Continuar praticando atividades que me fazem feliz.</li>
+                <li>Fortalecer minha fé e minha espiritualidade.</li>
+            </ul>
+        </section>
+
+        <section id="futuro">
+            <h2>Uma mensagem para a minha eu do futuro 📃💖</h2>
+
+            <p>
+                Estou me esforçando para alcançar a vida que eu desejo, mas acima de tudo respeito
+                os planos que Deus tem para mim. Penso que daqui uns dez anos a minha vida estará muito diferente,
+                com novas amizades, conquistas, desejos e ambições. Mas espero nunca perder a minha essência e
+                estar rodeada de quem amo sempre.
+            </p>
+
+            <br>
+
+            <div class="frase">
+                "Everything you lose is a step you take" -Taylor Swift
+            </div>
+        </section>
+
+        <section>
+            <h2>O que nunca quero esquecer?</h2>
+
+            <div class="botoes">
+                <button class="cor">Meus sonhos ☁️</button>
+                <button class="cor">Minha família 💖</button>
+                <button class="cor">Minha fé 🤍</button>
+                <button class="cor">Minha felicidade 🌷</button>
+            </div>
+        </section>
+
+    </main>
+
+    <footer>
+        <p>Feito com muito amor e carinho </p>
+        <p>Um registro dos meus sonhos, planos e desejos para um futuro não tão distante.</p>
+        <br>
+        <a href="index.html">Página inicial</a>
+        <br><br>
+        <p>© 2026 | Meu cantinho especial</p>
+    </footer>
+
+</body>
+</html>
